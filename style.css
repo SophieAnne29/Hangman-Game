@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aquamarine;
+}
+
+.container{
+    background-color: antiquewhite;
+    width: 500px;
+    position: absolute;
+    top: 25%;
+    left: 30%;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 10px 10px black;
+}
+
+#option-container{
+    text-align: center;
+
+}
+
+#option-container div{
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    margin: 5px;
+
+}
+
+.raleway{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+#option-container button{
+    padding: 7px 5px;
+    background-color: rgb(156, 211, 233);
+    color: black;
+    border-radius: 5px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+#hangman{
+    display: block;
+    margin: auto;
+    border: 10px solid black;
+    border-radius: 10px;
+}
+
+#user-input{
+    margin: 15px;
+
+}
+
+#letter-container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 15px;   
+    gap: 3px;
+    display: none;
+}
+
+#letter-container button{
+    height: 44px;
+    width: 44px;
+    border-radius: 5px;
+    background-color: lightsteelblue;
+    cursor: pointer;
+}
+
+.win-message{
+    color: green;
+}
+
+.lose-message{
+    color: red
+}
+
+.play-again{
+    color: black;
+    background-color: teal;
+    padding: 25px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
